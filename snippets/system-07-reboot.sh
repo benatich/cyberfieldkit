@@ -1,1 +1,0 @@
-if [ -f /run/reboot-required ]; then cat /run/reboot-required; else printf "%s\n" "No reboot-required marker (Debian/Ubuntu convention only)"; fi

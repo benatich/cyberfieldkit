@@ -1,1 +1,0 @@
-(timeout 8s df -li -x tmpfs -x devtmpfs)

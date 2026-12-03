@@ -1,0 +1,35 @@
+name: Candidate qualification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  portability:
+    strategy:
+      fail-fast: false
+      matrix:
+        image: ['debian:12', 'debian:13', 'ubuntu:24.04']
+    runs-on: ubuntu-latest
+    container: ${{ matrix.image }}
+    steps:
+      - name: Install test dependencies inside disposable CI container only
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends git ca-certificates bash dash zsh python3 shellcheck coreutils procps util-linux iproute2 iputils-ping openssl curl
+      - uses: actions/checkout@v4
+      - name: Build distribution from tracked sources
+        run: python3 scripts/build.py
+      - name: Verify artifact checksums
+        run: sha256sum -c SHA256SUMS
+      - name: Run as root
+        run: python3 tests/test_regression.py
+      - name: Run as ordinary user with reduced PATH
+        run: |
+          useradd -m cfktest
+          chmod -R a+rX .
+          su -s /bin/bash cfktest -c 'PATH=/usr/bin:/bin python3 tests/test_regression.py'
+      - name: Check generated code and lint
+        if: ${{ always() }}
+        run: python3 scripts/validate.py --require-shellcheck

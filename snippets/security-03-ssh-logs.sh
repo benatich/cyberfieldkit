@@ -1,1 +1,0 @@
-sudo journalctl -u ssh -u sshd -n 50 --no-pager

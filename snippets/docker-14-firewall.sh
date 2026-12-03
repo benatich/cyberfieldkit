@@ -1,1 +1,0 @@
-(sudo iptables -S DOCKER-USER; sudo ip6tables -S DOCKER-USER)

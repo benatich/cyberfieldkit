@@ -1,1 +1,0 @@
-(read -r -p 'IP de destination : ' target; if [[ "$target" =~ ^[0-9A-Fa-f:.]+$ ]]; then ip route get "$target"; else echo 'Adresse IP attendue'; fi)

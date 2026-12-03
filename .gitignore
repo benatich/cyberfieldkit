@@ -6,3 +6,10 @@ __pycache__/
 *.key
 *.log
 *.zip
+
+# Generated distribution artifacts (included in downloadable ZIP only)
+/dist/
+/snippets/
+/SHA256SUMS
+/SOURCE-SHA256SUMS
+/docs/test-results/

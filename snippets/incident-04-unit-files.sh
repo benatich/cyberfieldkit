@@ -1,1 +1,0 @@
-(systemctl list-unit-files --state=enabled --no-pager | head -100; find /etc/systemd/system -xdev -type f -mtime -7 -printf '%TY-%Tm-%Td %TH:%TM %p\n' | head -60)

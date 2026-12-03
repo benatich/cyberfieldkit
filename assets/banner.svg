@@ -14,7 +14,7 @@
 <g font-family="DejaVu Sans Mono,monospace">
  <circle cx="56" cy="35" r="5" fill="#22e6ca"/><circle cx="74" cy="35" r="5" fill="#4485a8"/><circle cx="92" cy="35" r="5" fill="#2a4b67"/>
  <text x="115" y="40" font-size="12" letter-spacing="1.5" fill="#8eb0c8">CYBERFIELDKIT // FIELD OPERATIONS</text>
- <text x="1225" y="40" text-anchor="end" font-size="12" fill="#36e3cd">COMMUNITY RELEASE / v1.1.1</text>
+ <text x="1225" y="40" text-anchor="end" font-size="12" fill="#36e3cd">RELEASE CANDIDATE / v1.2.0-rc.2</text>
  <text x="54" y="100" font-size="16" font-weight="bold" letter-spacing="3" fill="#27e3ca">&gt;_ DIAGNOSE. INVESTIGATE. DEFEND.</text>
 </g>
 <g font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold">
@@ -23,7 +23,7 @@
 </g>
 <text x="54" y="283" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#b9c9da">Linux diagnostics. Infrastructure visibility. Blue Team triage.</text>
 <g font-family="DejaVu Sans Mono,monospace" font-size="14" font-weight="bold">
- <rect x="54" y="308" width="149" height="31" rx="5" fill="#102b38" stroke="#23675f"/><text x="68" y="328" fill="#4df1d9">112 SNIPPETS</text>
+ <rect x="54" y="308" width="149" height="31" rx="5" fill="#102b38" stroke="#23675f"/><text x="68" y="328" fill="#4df1d9">117 SNIPPETS</text>
  <rect x="214" y="308" width="157" height="31" rx="5" fill="#112639" stroke="#285d80"/><text x="228" y="328" fill="#85caff">10 MODULES</text>
  <rect x="382" y="308" width="193" height="31" rx="5" fill="#102b38" stroke="#23675f"/><text x="396" y="328" fill="#4df1d9">WEBSSH READY</text>
 </g>

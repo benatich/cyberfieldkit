@@ -1,1 +1,0 @@
-(read -r -p 'Nom DNS : ' target; if [[ "$target" =~ ^[A-Za-z0-9][A-Za-z0-9.-]{0,252}$ ]]; then timeout 8s getent ahosts "$target"; else echo 'Nom invalide'; fi)

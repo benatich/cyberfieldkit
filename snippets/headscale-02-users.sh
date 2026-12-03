@@ -1,1 +1,0 @@
-sudo timeout 15s headscale users list

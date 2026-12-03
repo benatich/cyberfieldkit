@@ -1,1 +1,0 @@
-(stat -c '%a %U:%G %n' "$HOME" "$HOME/.ssh" "$HOME/.ssh/authorized_keys" 2>/dev/null)

@@ -1,1 +1,0 @@
-hostname; date -Is; uptime; free -h; timeout 8s df -lhT -x tmpfs -x devtmpfs

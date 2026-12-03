@@ -1,1 +1,0 @@
-(if command -v nft >/dev/null; then sudo timeout 10s nft list ruleset; else echo 'nft absent'; fi)

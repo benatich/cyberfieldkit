@@ -1,1 +1,0 @@
-(journalctl --list-boots --no-pager | tail -15)

@@ -1,1 +1,0 @@
-(if [ -r /var/log/apt/history.log ]; then tail -80 /var/log/apt/history.log; else echo 'Historique APT inaccessible'; fi)

@@ -1,1 +1,0 @@
-timeout 20s docker stats --no-stream

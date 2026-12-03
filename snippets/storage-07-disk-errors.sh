@@ -1,1 +1,0 @@
-(sudo journalctl -k --since '7 days ago' --no-pager -g 'I/O error|Buffer I/O|EXT4-fs error|XFS.*error|nvme.*timeout' -n 50)

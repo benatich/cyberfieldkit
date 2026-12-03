@@ -1,1 +1,0 @@
-(if command -v ausearch >/dev/null; then sudo timeout 10s ausearch -m USER_AUTH,USER_LOGIN -ts today --success no -i | tail -60; else echo "ausearch absent"; fi)

@@ -1,1 +1,0 @@
-(if command -v lvs >/dev/null; then sudo timeout 10s pvs; sudo timeout 10s vgs; sudo timeout 10s lvs -a -o lv_name,vg_name,lv_size,lv_attr; else echo 'LVM absent'; fi)

@@ -1,1 +1,0 @@
-for s in ssh docker tailscaled; do printf "%s: " "$s"; systemctl is-active "$s"; done

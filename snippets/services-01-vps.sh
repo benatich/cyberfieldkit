@@ -1,1 +1,0 @@
-for s in headscale caddy ssh fail2ban; do printf "%s: " "$s"; systemctl is-active "$s"; done

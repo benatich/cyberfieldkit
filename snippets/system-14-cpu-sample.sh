@@ -1,1 +1,0 @@
-(if command -v mpstat >/dev/null; then mpstat -P ALL 1 5; else echo 'mpstat absent (sysstat)'; fi)

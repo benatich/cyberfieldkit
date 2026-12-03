@@ -1,1 +1,0 @@
-if command -v ufw >/dev/null; then sudo ufw status verbose; else echo "UFW absent"; fi

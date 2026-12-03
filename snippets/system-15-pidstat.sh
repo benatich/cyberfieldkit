@@ -1,1 +1,0 @@
-(if command -v pidstat >/dev/null; then timeout 12s pidstat -u -r -d 1 3; else echo 'pidstat absent (sysstat)'; fi)

@@ -1,1 +1,0 @@
-(if command -v lastb >/dev/null; then sudo timeout 5s lastb -n 20; else echo 'lastb absent'; fi)

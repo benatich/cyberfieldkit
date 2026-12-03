@@ -1,1 +1,0 @@
-(systemctl show headscale --no-pager -p ActiveState -p SubState -p User -p Group -p MainPID -p MemoryCurrent -p NRestarts)

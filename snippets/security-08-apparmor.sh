@@ -1,1 +1,0 @@
-if command -v aa-status >/dev/null; then sudo aa-status | head -35; else echo "AppArmor absent"; fi

@@ -1,1 +1,0 @@
-(cat /etc/os-release; uname -a; lscpu | head -25)

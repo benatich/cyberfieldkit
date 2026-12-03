@@ -1,1 +1,0 @@
-(read -r -p 'Chemin absolu du fichier local : ' f; if [[ "$f" == /* && -f "$f" && ! -L "$f" ]] && [ "$(stat -c %s -- "$f")" -le 104857600 ]; then timeout 15s sha256sum -- "$f"; else echo 'Fichier régulier <= 100 Mio attendu'; fi)

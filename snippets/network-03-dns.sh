@@ -1,1 +1,0 @@
-if command -v resolvectl >/dev/null; then resolvectl status; else cat /etc/resolv.conf; fi

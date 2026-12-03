@@ -1,1 +1,0 @@
-(date -u -Is; hostname; uptime; who; if command -v last >/dev/null; then last -n 15; else echo "last absent"; fi)

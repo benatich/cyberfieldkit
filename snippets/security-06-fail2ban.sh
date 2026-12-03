@@ -1,1 +1,0 @@
-if command -v fail2ban-client >/dev/null; then sudo fail2ban-client status; else echo "Fail2ban absent"; fi

@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.2.0-rc.2 — Qualification candidate
+
+- Kernel parameter reads are independent; absent/inaccessible procfs keys report UNKNOWN, other read failures remain errors.
+- Explicit limited scope for SUID/SGID inventory.
+- Source-only Git layout; CI generates distributions from sources and runs root and ordinary-user regressions.
+- Added missing-IPv6 and failed-read fixtures; WebSSH wrapper size/echo remains a device acceptance gate.
+- No stable release or Gist update.
+
+## v1.2.0-rc.1 — Reliability candidate
+
+- Deterministic Bash and WebSSH outputs, standard PATH and shared runtime.
+- Explicit invalid-input and missing-capability states; pipeline failure propagation.
+- Partial token masking expanded; no anonymization claim.
+- Generic service probes and configurable Headscale health endpoint.
+- Five bounded persistence inventories, fuller cron metadata and process tree, structured Docker health.
+- Regression fixtures and proposed CI with mandatory ShellCheck. No stable release qualification or publication.
+
 ## v1.1.1 — Community Edition
 
 - Retains 112 snippets in 10 modules from v1.1.0; removes references to a personal service from the service health and log snippets, and updates generic labels.

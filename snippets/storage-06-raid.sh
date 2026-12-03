@@ -1,1 +1,0 @@
-(if [ -r /proc/mdstat ]; then cat /proc/mdstat; else echo 'mdstat absent'; fi)

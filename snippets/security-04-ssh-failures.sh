@@ -1,1 +1,0 @@
-sudo journalctl -u ssh -u sshd --since "24 hours ago" --no-pager | grep -Ei "failed|invalid user|authentication failure" | tail -50

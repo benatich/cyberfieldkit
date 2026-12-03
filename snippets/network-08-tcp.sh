@@ -1,1 +1,0 @@
-(if command -v nstat >/dev/null; then nstat -azs | grep -Ei 'Retrans|Timeout|InErr|OutRst|Listen|Drop' | head -50; fi)

@@ -1,1 +1,0 @@
-(who; w; if command -v last >/dev/null; then last -n 10; else echo "last absent"; fi)

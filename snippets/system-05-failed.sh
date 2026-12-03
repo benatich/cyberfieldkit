@@ -1,1 +1,0 @@
-systemctl --failed --no-pager

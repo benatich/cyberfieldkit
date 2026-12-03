@@ -1,20 +1,22 @@
-# CyberFieldKit — Guide rapide en français
+# Guide français — v1.2.0-rc.2
 
-112 commandes de diagnostic Linux, réparties en 10 catégories. Aucun agent à installer ni changement volontaire de configuration système. L'édition communautaire est indépendante du catalogue personnel.
+Candidat de consolidation, non qualifié pour la production. 117 diagnostics, 10 modules. Ne pas remplacer le Gist personnel ni publier une release stable.
 
-## Import WebSSH
-
-WebSSH 32.7+ : Snippets → … → Import from Gist… → copier [le Gist communautaire](https://gist.github.com/benatich/e8b58c8356ef37809b417f308d5909b1) → Search → sélectionner uniquement les fichiers `.sh` → Import. Le fichier LICENSE n'est pas une commande. `webssh.json` fournit les noms et icônes. La version gratuite est limitée à trois Snippets. Depuis 33.4, utiliser la sélection multiple pour créer les groupes ; les tags ne sont pas importés.
-
-## Linux
-
-Consulter [le catalogue](../catalogue.md) pour les prérequis, droits sudo, interactions et trafic de test. Depuis la racine du dépôt :
+Depuis le dossier extrait :
 
 ```bash
+python3 scripts/build.py
 sha256sum -c SHA256SUMS
 python3 scripts/validate.py
-cat snippets/system-01-health.sh
-bash snippets/system-01-health.sh
+python3 tests/test_regression.py
 ```
 
-Ne pas lancer les tests réseau sur un réseau isolé. Ne jamais publier les résultats bruts contenant des comptes, IP, clés ou logs. Les commandes de triage ne remplacent pas une acquisition forensique. Ne pas élargir les privilèges pour exécuter un snippet. Les sorties vides ne prouvent pas l'absence d'incident. Certaines commandes demandent des outils optionnels ; aucune installation automatique. Les délais de timeout ne garantissent pas la fin d'un processus bloqué en I/O noyau.
+Pour le contrôle obligatoire ShellCheck : `python3 scripts/validate.py --require-shellcheck`.
+
+Git ne versionne que les sources ; le ZIP de distribution inclut également les fichiers générés.
+
+Les sources sont dans `src/`, les scripts autonomes dans `dist/linux/` et les commandes WebSSH dans `snippets/`. Les wrappers imposent Bash et rétablissent le PATH standard. Ne pas coller les sources non générées. Tester d'abord un seul Snippet WebSSH sur un système autorisé de test.
+
+`DONE` signifie fin de commande sans erreur remontée, non conformité. `SKIP` et `UNKNOWN` ne signifient jamais qu'une protection est absente. La redaction partielle n'anonymise pas les sorties. Aucun log brut ne doit être publié. Les tests réseau restent soumis à autorisation. Ne pas modifier l'isolation d'un système offline.
+
+Voir [les contrôles de validation](VALIDATION.md) et [les conditions de qualification](QUALIFICATION.md).

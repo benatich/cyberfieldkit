@@ -1,1 +1,0 @@
-(systemctl list-jobs --no-pager)

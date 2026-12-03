@@ -1,1 +1,0 @@
-apt list --upgradable 2>/dev/null

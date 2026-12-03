@@ -1,1 +1,0 @@
-(if [ -r /var/log/dpkg.log ]; then tail -50 /var/log/dpkg.log; else echo 'Historique dpkg inaccessible'; fi)

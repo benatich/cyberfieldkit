@@ -1,1 +1,0 @@
-(ip -br addr show tailscale0; ip -s link show tailscale0)

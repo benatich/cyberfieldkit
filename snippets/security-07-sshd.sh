@@ -1,1 +1,0 @@
-sudo sshd -T | grep -E "^(port|permitrootlogin|passwordauthentication|pubkeyauthentication|kbdinteractiveauthentication|allowtcpforwarding|x11forwarding|maxauthtries) "
