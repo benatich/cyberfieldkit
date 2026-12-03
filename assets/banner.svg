@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">CyberFieldKit</title><desc id="desc">Futuristic dark terminal interface, cyan shield and hexagonal circuitry; Linux, Blue Team and ethical hacking.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050b16"/><stop offset="1" stop-color="#10253b"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#20e6ca"/><stop offset="1" stop-color="#45a8ff"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bd8f3" stroke-opacity=".075"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#21e6c6" stop-opacity=".17"/><stop offset="1" stop-color="#21e6c6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="420" rx="18" fill="#07101e"/>
+<rect x="1" y="1" width="1278" height="418" rx="18" fill="url(#bg)" stroke="#28516d" stroke-width="2"/>
+<rect width="1280" height="420" rx="18" fill="url(#grid)"/>
+<ellipse cx="1050" cy="205" rx="280" ry="260" fill="url(#halo)"/>
+<g stroke="#23cdbd" stroke-width="1.5" fill="none" opacity=".55"><path d="M0 64H26L40 50H260M1280 356H1254L1240 370H1040M0 350H25L42 367H220M1280 62H1248L1231 45H1090"/><path d="M892 80H941L959 98H1010M1150 312H1200L1220 332H1280M901 290H940L960 270H980"/><circle cx="260" cy="50" r="3"/><circle cx="1040" cy="370" r="3"/></g>
+<g font-family="DejaVu Sans Mono,monospace">
+ <circle cx="56" cy="35" r="5" fill="#22e6ca"/><circle cx="74" cy="35" r="5" fill="#4485a8"/><circle cx="92" cy="35" r="5" fill="#2a4b67"/>
+ <text x="115" y="40" font-size="12" letter-spacing="1.5" fill="#8eb0c8">CYBERFIELDKIT // FIELD OPERATIONS</text>
+ <text x="1225" y="40" text-anchor="end" font-size="12" fill="#36e3cd">COMMUNITY RELEASE / v1.1.1</text>
+ <text x="54" y="100" font-size="16" font-weight="bold" letter-spacing="3" fill="#27e3ca">&gt;_ DIAGNOSE. INVESTIGATE. DEFEND.</text>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold">
+ <text x="50" y="177" font-size="67" fill="#f2f8ff" letter-spacing="1">CYBERFIELDKIT</text>
+ <text x="50" y="247" font-size="34" fill="url(#accent)">LINUX &amp; CYBERSECURITY TOOLKIT</text>
+</g>
+<text x="54" y="283" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#b9c9da">Linux diagnostics. Infrastructure visibility. Blue Team triage.</text>
+<g font-family="DejaVu Sans Mono,monospace" font-size="14" font-weight="bold">
+ <rect x="54" y="308" width="149" height="31" rx="5" fill="#102b38" stroke="#23675f"/><text x="68" y="328" fill="#4df1d9">112 SNIPPETS</text>
+ <rect x="214" y="308" width="157" height="31" rx="5" fill="#112639" stroke="#285d80"/><text x="228" y="328" fill="#85caff">10 MODULES</text>
+ <rect x="382" y="308" width="193" height="31" rx="5" fill="#102b38" stroke="#23675f"/><text x="396" y="328" fill="#4df1d9">WEBSSH READY</text>
+</g>
+<g transform="translate(1060 208)">
+ <circle r="134" fill="none" stroke="#225873" stroke-width="1.5" stroke-dasharray="3 7"/><circle r="109" fill="none" stroke="#2e7887" stroke-opacity=".7"/><circle r="95" fill="none" stroke="#244454"/>
+ <path d="M-117 -66L0 -134 117 -66 117 66 0 134 -117 66Z" fill="#061928" fill-opacity=".78" stroke="url(#accent)" stroke-width="2"/>
+ <path d="M0 -84L63 -61V-5C63 34 39 61 0 83C-39 61 -63 34 -63 -5V-61Z" fill="#0c293a" stroke="url(#accent)" stroke-width="4"/>
+ <path d="M-28 -27L-49 -7 -28 13M28 -27L49 -7 28 13M11 -38L-10 26" stroke="#54f0d7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M-25 43H25" stroke="#73b9ff" stroke-width="3" stroke-linecap="round"/>
+ <g fill="#2be0c4"><circle cx="-117" cy="-66" r="4"/><circle cx="117" cy="66" r="4"/><circle cy="-134" r="4"/><circle cy="134" r="4"/></g>
+</g>
+<path d="M54 365H1226" stroke="#2b5069"/>
+<text x="54" y="389" font-family="DejaVu Sans Mono,monospace" font-size="13" letter-spacing="1" fill="#87a6bf">SYSADMIN  /  CYBERSECURITY ENGINEER  /  ETHICAL HACKER</text>
+<text x="1226" y="389" text-anchor="end" font-family="DejaVu Sans Mono,monospace" font-size="13" fill="#38e0c8">[ AUTHORIZED USE ONLY ]</text>
+</svg>

@@ -1,0 +1,1 @@
+tailscale status; tailscale ip

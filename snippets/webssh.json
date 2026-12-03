@@ -1,0 +1,1131 @@
+{
+  "version": 1,
+  "files": {
+    "docker-01-containers.sh": {
+      "name": "DOCKER | Conteneurs",
+      "summary": "État des conteneurs, ports et noms",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-02-resources.sh": {
+      "name": "DOCKER | Ressources",
+      "summary": "CPU, RAM et I/O à un instant donné",
+      "os": [
+        "linux"
+      ],
+      "icon": "chart.bar",
+      "danger": false,
+      "root": false
+    },
+    "docker-03-storage.sh": {
+      "name": "DOCKER | Stockage Docker",
+      "summary": "Occupation disque, sans nettoyage",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": false
+    },
+    "docker-04-networks.sh": {
+      "name": "DOCKER | Réseaux Docker",
+      "summary": "Liste des réseaux Docker",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "docker-05-volumes.sh": {
+      "name": "DOCKER | Volumes Docker",
+      "summary": "Liste des volumes persistants",
+      "os": [
+        "linux"
+      ],
+      "icon": "externaldrive",
+      "danger": false,
+      "root": false
+    },
+    "docker-06-privileges.sh": {
+      "name": "DOCKER | Privilèges conteneurs",
+      "summary": "Utilisateur, mode privilégié, réseau et rootfs (sans variables d’environnement)",
+      "os": [
+        "linux"
+      ],
+      "icon": "lock.shield",
+      "danger": false,
+      "root": false
+    },
+    "docker-07-health.sh": {
+      "name": "DOCKER | Santé conteneurs",
+      "summary": "État et healthcheck sans logs ni variables",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-08-images.sh": {
+      "name": "DOCKER | Inventaire images",
+      "summary": "Tags, tailles et identifiants images",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-09-mounts.sh": {
+      "name": "DOCKER | Montages conteneurs",
+      "summary": "Sources, destinations et droits des montages",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-10-security.sh": {
+      "name": "DOCKER | Sécurité moteur",
+      "summary": "Options AppArmor, seccomp et rootless du moteur",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-11-caps.sh": {
+      "name": "DOCKER | Capabilities et sécurité",
+      "summary": "CapAdd, CapDrop et SecurityOpt des conteneurs actifs",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-12-restarts.sh": {
+      "name": "DOCKER | Redémarrages et OOM",
+      "summary": "État des conteneurs et compteurs de restart",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-13-compose.sh": {
+      "name": "DOCKER | Projets Compose",
+      "summary": "Liste des projets Compose sans afficher les variables",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-14-firewall.sh": {
+      "name": "DOCKER | Chaîne DOCKER-USER",
+      "summary": "Consultation de la chaîne si backend iptables",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": true
+    },
+    "docker-15-reslimits.sh": {
+      "name": "DOCKER | Limites CPU mémoire",
+      "summary": "Limites configurées des conteneurs en cours",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "docker-16-socket.sh": {
+      "name": "DOCKER | Permissions socket Docker",
+      "summary": "Contrôle du socket standard sans connexion",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "headscale-01-nodes.sh": {
+      "name": "HEADSCALE | Nœuds VPN",
+      "summary": "Équipements, statut et expiration des clés",
+      "os": [
+        "linux"
+      ],
+      "icon": "point.3.connected.trianglepath.dotted",
+      "danger": false,
+      "root": true
+    },
+    "headscale-02-users.sh": {
+      "name": "HEADSCALE | Utilisateurs VPN",
+      "summary": "Liste des utilisateurs Headscale",
+      "os": [
+        "linux"
+      ],
+      "icon": "person.2",
+      "danger": false,
+      "root": true
+    },
+    "headscale-03-policy.sh": {
+      "name": "HEADSCALE | Grants actifs",
+      "summary": "Politique de contrôle d’accès effective",
+      "os": [
+        "linux"
+      ],
+      "icon": "lock.shield",
+      "danger": false,
+      "root": true
+    },
+    "headscale-04-health.sh": {
+      "name": "HEADSCALE | Santé locale",
+      "summary": "Contrôle HTTP local du backend sur le port 8080",
+      "os": [
+        "linux"
+      ],
+      "icon": "heart.text.square",
+      "danger": false,
+      "root": false
+    },
+    "headscale-05-logs.sh": {
+      "name": "HEADSCALE | Logs VPN",
+      "summary": "50 lignes Headscale, masquage des jetons hskey connus",
+      "os": [
+        "linux"
+      ],
+      "icon": "doc.text",
+      "danger": false,
+      "root": true
+    },
+    "headscale-06-version.sh": {
+      "name": "HEADSCALE | Version Headscale",
+      "summary": "Version installée",
+      "os": [
+        "linux"
+      ],
+      "icon": "lock.shield",
+      "danger": false,
+      "root": false
+    },
+    "headscale-07-perms.sh": {
+      "name": "HEADSCALE | Permissions Headscale",
+      "summary": "Droits de la configuration et des données sans lecture des secrets",
+      "os": [
+        "linux"
+      ],
+      "icon": "lock.shield",
+      "danger": false,
+      "root": true
+    },
+    "headscale-08-unit.sh": {
+      "name": "HEADSCALE | Service Headscale",
+      "summary": "Propriétés systemd ciblées et consommation",
+      "os": [
+        "linux"
+      ],
+      "icon": "lock.shield",
+      "danger": false,
+      "root": false
+    },
+    "headscale-09-errors.sh": {
+      "name": "HEADSCALE | Erreurs Headscale",
+      "summary": "50 erreurs récentes avec masquage partiel des clés",
+      "os": [
+        "linux"
+      ],
+      "icon": "lock.shield",
+      "danger": false,
+      "root": true
+    },
+    "incident-01-timeline.sh": {
+      "name": "INCIDENT | Contexte incident",
+      "summary": "Heure UTC, uptime et sessions actuelles",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": false
+    },
+    "incident-02-process-tree.sh": {
+      "name": "INCIDENT | Arbre processus",
+      "summary": "Processus et parents sans arguments potentiellement secrets",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": false
+    },
+    "incident-03-deleted-exe.sh": {
+      "name": "INCIDENT | Exécutables supprimés",
+      "summary": "Liens proc vers exécutables supprimés; indicateur non conclusif",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": true
+    },
+    "incident-04-unit-files.sh": {
+      "name": "INCIDENT | Persistance systemd",
+      "summary": "Services activés et fichiers locaux récents",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": false
+    },
+    "incident-05-cron.sh": {
+      "name": "INCIDENT | Persistance cron",
+      "summary": "Métadonnées des tâches cron sans lire leurs commandes",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": true
+    },
+    "incident-06-account-changes.sh": {
+      "name": "INCIDENT | Modifications comptes",
+      "summary": "Dates des bases de comptes et clés système, sans contenu",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": true
+    },
+    "incident-07-kernel-modules.sh": {
+      "name": "INCIDENT | Modules chargés",
+      "summary": "Inventaire des modules noyau",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": false
+    },
+    "incident-08-audit-events.sh": {
+      "name": "INCIDENT | Événements audit",
+      "summary": "Échecs authentification et login depuis aujourd’hui si audités",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": true
+    },
+    "incident-09-file-hash.sh": {
+      "name": "INCIDENT | Empreinte fichier",
+      "summary": "SHA256 d'un fichier régulier local choisi, limité en taille",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": false
+    },
+    "incident-10-logins.sh": {
+      "name": "INCIDENT | Historique échecs login",
+      "summary": "Dernières entrées btmp si disponibles",
+      "os": [
+        "linux"
+      ],
+      "icon": "magnifyingglass",
+      "danger": false,
+      "root": true
+    },
+    "network-01-interfaces.sh": {
+      "name": "NETWORK | Interfaces et routes",
+      "summary": "IPv4, IPv6 et routes principales",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-02-connections.sh": {
+      "name": "NETWORK | Connexions actives",
+      "summary": "Sockets TCP/UDP, connexions et processus",
+      "os": [
+        "linux"
+      ],
+      "icon": "arrow.left.arrow.right",
+      "danger": false,
+      "root": true
+    },
+    "network-03-dns.sh": {
+      "name": "NETWORK | DNS local",
+      "summary": "Configuration systemd-resolved ou resolv.conf",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-04-counters.sh": {
+      "name": "NETWORK | Compteurs réseau",
+      "summary": "Erreurs et compteurs des interfaces",
+      "os": [
+        "linux"
+      ],
+      "icon": "chart.bar",
+      "danger": false,
+      "root": false
+    },
+    "network-05-sockets.sh": {
+      "name": "NETWORK | Résumé sockets",
+      "summary": "Compteurs TCP UDP et sockets",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-06-neighbors.sh": {
+      "name": "NETWORK | Voisinage ARP/NDP",
+      "summary": "Tables de voisins locales sans scan",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-07-policy-routing.sh": {
+      "name": "NETWORK | Routage avancé",
+      "summary": "Règles et tables de routage IPv4 IPv6",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-08-tcp.sh": {
+      "name": "NETWORK | Statistiques TCP",
+      "summary": "Compteurs retransmissions et erreurs, sans remise à zéro",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-09-link.sh": {
+      "name": "NETWORK | État liens et MTU",
+      "summary": "Inventaire interfaces et MTU",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-10-route-target.sh": {
+      "name": "NETWORK | Route vers une cible",
+      "summary": "Saisie d'une IPv4 ou IPv6; consultation locale sans trafic",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-11-dns-query.sh": {
+      "name": "NETWORK | Résolution DNS",
+      "summary": "Résolution d'un nom saisi; génère une requête DNS",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "network-12-ping.sh": {
+      "name": "NETWORK | Test connectivité",
+      "summary": "4 paquets vers une cible autorisée saisie manuellement",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "packages-01-apt-history.sh": {
+      "name": "PACKAGES | Historique APT",
+      "summary": "Dernières opérations APT locales",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "packages-02-dpkg-history.sh": {
+      "name": "PACKAGES | Historique dpkg",
+      "summary": "Dernières installations et mises à jour dpkg",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "packages-03-rpm-history.sh": {
+      "name": "PACKAGES | Historique RPM",
+      "summary": "30 derniers paquets installés selon la base RPM locale",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "packages-04-version.sh": {
+      "name": "PACKAGES | Version paquet",
+      "summary": "Interroger la base locale dpkg ou RPM",
+      "os": [
+        "linux"
+      ],
+      "icon": "shippingbox",
+      "danger": false,
+      "root": false
+    },
+    "security-01-sessions.sh": {
+      "name": "SECURITY | Sessions",
+      "summary": "Sessions et dernières connexions",
+      "os": [
+        "linux"
+      ],
+      "icon": "person.2",
+      "danger": false,
+      "root": false
+    },
+    "security-02-ports.sh": {
+      "name": "SECURITY | Ports en écoute",
+      "summary": "Sockets TCP/UDP et processus (sudo)",
+      "os": [
+        "linux"
+      ],
+      "icon": "lock.shield",
+      "danger": false,
+      "root": true
+    },
+    "security-03-ssh-logs.sh": {
+      "name": "SECURITY | Logs SSH",
+      "summary": "50 derniers événements OpenSSH",
+      "os": [
+        "linux"
+      ],
+      "icon": "doc.text",
+      "danger": false,
+      "root": true
+    },
+    "security-04-ssh-failures.sh": {
+      "name": "SECURITY | Échecs SSH",
+      "summary": "Tentatives échouées sur 24h, maximum 50 lignes",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield.lefthalf.filled",
+      "danger": false,
+      "root": true
+    },
+    "security-05-ufw.sh": {
+      "name": "SECURITY | Firewall UFW",
+      "summary": "État du pare-feu Ubuntu",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": true,
+      "packages": {
+        "apt": "ufw"
+      }
+    },
+    "security-06-fail2ban.sh": {
+      "name": "SECURITY | Fail2ban",
+      "summary": "État des jails si installé",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield.checkered",
+      "danger": false,
+      "root": true,
+      "packages": {
+        "apt": "fail2ban"
+      }
+    },
+    "security-07-sshd.sh": {
+      "name": "SECURITY | Configuration SSH",
+      "summary": "Paramètres globaux effectifs (hors Match spécifiques)",
+      "os": [
+        "linux"
+      ],
+      "icon": "key",
+      "danger": false,
+      "root": true
+    },
+    "security-08-apparmor.sh": {
+      "name": "SECURITY | AppArmor",
+      "summary": "Résumé du confinement si installé",
+      "os": [
+        "linux"
+      ],
+      "icon": "lock.shield",
+      "danger": false,
+      "root": true
+    },
+    "security-09-auditd.sh": {
+      "name": "SECURITY | Auditd",
+      "summary": "État du service et compteurs audit si installé",
+      "os": [
+        "linux"
+      ],
+      "icon": "list.bullet.clipboard",
+      "danger": false,
+      "root": true
+    },
+    "security-10-sudo.sh": {
+      "name": "SECURITY | Comptes privilégiés",
+      "summary": "Groupes locaux sudo, wheel et docker",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": true
+    },
+    "security-11-authkeys.sh": {
+      "name": "SECURITY | Empreintes SSH utilisateur",
+      "summary": "Empreintes publiques autorisées du compte courant",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": false
+    },
+    "security-12-ssh-perms.sh": {
+      "name": "SECURITY | Permissions SSH",
+      "summary": "Droits du dossier et fichiers SSH, sans lire les clés",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": false
+    },
+    "security-13-firewall.sh": {
+      "name": "SECURITY | Règles nftables",
+      "summary": "Liste locale des règles et chaînes netfilter",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": true
+    },
+    "security-14-iptables.sh": {
+      "name": "SECURITY | Filtrage IPv4 IPv6",
+      "summary": "Politiques et chaînes INPUT/FORWARD sans modification",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": true
+    },
+    "security-15-audit-rules.sh": {
+      "name": "SECURITY | Règles Auditd",
+      "summary": "Règles d'audit chargées, si disponible",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": true
+    },
+    "security-16-kernel.sh": {
+      "name": "SECURITY | Protections noyau",
+      "summary": "ASLR, pointeurs noyau, redirects et forwarding",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": false
+    },
+    "security-17-ssh-success.sh": {
+      "name": "SECURITY | SSH réussis",
+      "summary": "Derniers logins SSH acceptés sur 24h",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": true
+    },
+    "security-18-auto-updates.sh": {
+      "name": "SECURITY | Patching automatique",
+      "summary": "État des services et timers APT",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": false
+    },
+    "security-19-selinux.sh": {
+      "name": "SECURITY | SELinux",
+      "summary": "État SELinux sur distributions compatibles",
+      "os": [
+        "linux"
+      ],
+      "icon": "shield",
+      "danger": false,
+      "root": false
+    },
+    "services-01-vps.sh": {
+      "name": "SERVICES | VPN & web services",
+      "summary": "État individuel de Headscale, Caddy, SSH et Fail2ban",
+      "os": [
+        "linux"
+      ],
+      "icon": "server.rack",
+      "danger": false,
+      "root": false
+    },
+    "services-02-rb.sh": {
+      "name": "SERVICES | Docker & VPN client",
+      "summary": "État individuel de SSH, Docker et Tailscale",
+      "os": [
+        "linux"
+      ],
+      "icon": "server.rack",
+      "danger": false,
+      "root": false
+    },
+    "services-03-logs.sh": {
+      "name": "SERVICES | Logs service au choix",
+      "summary": "Saisie interactive, liste de services autorisés, 50 lignes",
+      "os": [
+        "linux"
+      ],
+      "icon": "doc.text",
+      "danger": false,
+      "root": true
+    },
+    "services-04-timers.sh": {
+      "name": "SERVICES | Timers systemd",
+      "summary": "Tâches planifiées systemd",
+      "os": [
+        "linux"
+      ],
+      "icon": "gearshape",
+      "danger": false,
+      "root": false
+    },
+    "services-05-jobs.sh": {
+      "name": "SERVICES | Jobs systemd",
+      "summary": "Opérations systemd en attente",
+      "os": [
+        "linux"
+      ],
+      "icon": "gearshape",
+      "danger": false,
+      "root": false
+    },
+    "services-06-unit.sh": {
+      "name": "SERVICES | État service au choix",
+      "summary": "Propriétés ciblées sans afficher environnement ou secrets",
+      "os": [
+        "linux"
+      ],
+      "icon": "gearshape",
+      "danger": false,
+      "root": false
+    },
+    "services-07-boots.sh": {
+      "name": "SERVICES | Historique démarrages",
+      "summary": "Démarrages connus de journald",
+      "os": [
+        "linux"
+      ],
+      "icon": "gearshape",
+      "danger": false,
+      "root": false
+    },
+    "services-08-caddy.sh": {
+      "name": "SERVICES | Caddyfile syntax",
+      "summary": "Adaptation Caddyfile sans provisionnement complet ni rechargement",
+      "os": [
+        "linux"
+      ],
+      "icon": "gearshape",
+      "danger": false,
+      "root": true
+    },
+    "services-09-tls.sh": {
+      "name": "SERVICES | Certificat HTTPS",
+      "summary": "Sujet, émetteur, dates; connexion à un nom autorisé",
+      "os": [
+        "linux"
+      ],
+      "icon": "gearshape",
+      "danger": false,
+      "root": false
+    },
+    "storage-01-inodes.sh": {
+      "name": "STORAGE | Occupation inodes",
+      "summary": "Saturation inode des systèmes de fichiers locaux",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": false
+    },
+    "storage-02-io.sh": {
+      "name": "STORAGE | Latence stockage",
+      "summary": "iostat étendu, échantillons bornés",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": false
+    },
+    "storage-03-mounts.sh": {
+      "name": "STORAGE | Montages locaux et NFS",
+      "summary": "Inventaire sans parcourir les données",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": false
+    },
+    "storage-04-nfs.sh": {
+      "name": "STORAGE | Statistiques NFS client",
+      "summary": "Compteurs RPC et montages sans scan de fichiers",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": false
+    },
+    "storage-05-lvm.sh": {
+      "name": "STORAGE | Volumes LVM",
+      "summary": "Inventaire PV VG LV sans modification",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": true
+    },
+    "storage-06-raid.sh": {
+      "name": "STORAGE | RAID logiciel",
+      "summary": "État des ensembles mdadm du noyau",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": false
+    },
+    "storage-07-disk-errors.sh": {
+      "name": "STORAGE | Erreurs disque",
+      "summary": "Dernières erreurs I/O détectées par le noyau",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": true
+    },
+    "storage-08-journal.sh": {
+      "name": "STORAGE | Taille journaux",
+      "summary": "Espace occupé par journald sans nettoyage",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": false
+    },
+    "storage-09-open-deleted.sh": {
+      "name": "STORAGE | Fichiers supprimés ouverts",
+      "summary": "Détecter espace retenu par des descripteurs ouverts",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": true
+    },
+    "system-01-health.sh": {
+      "name": "SYSTEM | Health check",
+      "summary": "Identité, charge, mémoire et espace disque",
+      "os": [
+        "linux"
+      ],
+      "icon": "heart.text.square",
+      "danger": false,
+      "root": false
+    },
+    "system-02-cpu.sh": {
+      "name": "SYSTEM | Top CPU",
+      "summary": "Processus classés par utilisation CPU",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "system-03-memory.sh": {
+      "name": "SYSTEM | Top RAM",
+      "summary": "Processus classés par mémoire",
+      "os": [
+        "linux"
+      ],
+      "icon": "memorychip",
+      "danger": false,
+      "root": false
+    },
+    "system-04-storage.sh": {
+      "name": "SYSTEM | Disques",
+      "summary": "Systèmes de fichiers et périphériques",
+      "os": [
+        "linux"
+      ],
+      "icon": "internaldrive",
+      "danger": false,
+      "root": false
+    },
+    "system-05-failed.sh": {
+      "name": "SYSTEM | Services en échec",
+      "summary": "Services systemd en échec",
+      "os": [
+        "linux"
+      ],
+      "icon": "exclamationmark.triangle",
+      "danger": false,
+      "root": false
+    },
+    "system-06-updates.sh": {
+      "name": "SYSTEM | Correctifs disponibles",
+      "summary": "Mises à jour connues du cache APT (sans actualisation)",
+      "os": [
+        "linux"
+      ],
+      "icon": "arrow.down.circle",
+      "danger": false,
+      "root": false
+    },
+    "system-07-reboot.sh": {
+      "name": "SYSTEM | Reboot marker (APT)",
+      "summary": "Marqueur Debian/Ubuntu, ne garantit pas l’absence de redémarrage nécessaire",
+      "os": [
+        "linux"
+      ],
+      "icon": "power",
+      "danger": false,
+      "root": false
+    },
+    "system-08-errors.sh": {
+      "name": "SYSTEM | Erreurs système 24h",
+      "summary": "50 dernières erreurs accessibles au compte courant",
+      "os": [
+        "linux"
+      ],
+      "icon": "exclamationmark.circle",
+      "danger": false,
+      "root": false
+    },
+    "system-09-os.sh": {
+      "name": "SYSTEM | Inventaire OS",
+      "summary": "Distribution, kernel et architecture",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "system-10-load.sh": {
+      "name": "SYSTEM | Charge en temps réel",
+      "summary": "Échantillonnage CPU et file d'attente",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "system-11-pressure.sh": {
+      "name": "SYSTEM | Pression PSI",
+      "summary": "CPU, mémoire et I/O (Linux PSI)",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "system-12-oom.sh": {
+      "name": "SYSTEM | OOM killer",
+      "summary": "Événements OOM du noyau depuis 7 jours",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": true
+    },
+    "system-13-swap.sh": {
+      "name": "SYSTEM | Swap et mémoire",
+      "summary": "État swap et compteurs mémoire",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "system-14-cpu-sample.sh": {
+      "name": "SYSTEM | CPU par cœur",
+      "summary": "Mesure mpstat sur 5 secondes si sysstat disponible",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "system-15-pidstat.sh": {
+      "name": "SYSTEM | Activité processus",
+      "summary": "Échantillons CPU mémoire I/O avec pidstat",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "system-16-kernel.sh": {
+      "name": "SYSTEM | Erreurs noyau",
+      "summary": "50 dernières alertes du noyau sur 24h",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": true
+    },
+    "system-17-time.sh": {
+      "name": "SYSTEM | Horloge et NTP",
+      "summary": "État de synchronisation et fuseau",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "system-18-process.sh": {
+      "name": "SYSTEM | Processus bloqués",
+      "summary": "Processus en attente non interruptible",
+      "os": [
+        "linux"
+      ],
+      "icon": "cpu",
+      "danger": false,
+      "root": false
+    },
+    "tailscale-01-status.sh": {
+      "name": "TAILSCALE | Client VPN",
+      "summary": "État du client et IP VPN",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "tailscale-02-netcheck.sh": {
+      "name": "TAILSCALE | Diagnostic NAT",
+      "summary": "Diagnostic réseau et DERP ; génère du trafic sortant",
+      "os": [
+        "linux"
+      ],
+      "icon": "antenna.radiowaves.left.and.right",
+      "danger": false,
+      "root": false
+    },
+    "tailscale-03-version.sh": {
+      "name": "TAILSCALE | Version Tailscale",
+      "summary": "Version client",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "tailscale-04-interface.sh": {
+      "name": "TAILSCALE | Interface VPN",
+      "summary": "Adresses et compteurs de tailscale0",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    },
+    "tailscale-05-logs.sh": {
+      "name": "TAILSCALE | Logs client VPN",
+      "summary": "Dernières erreurs client avec masquage partiel des clés",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": true
+    },
+    "tailscale-06-ping.sh": {
+      "name": "TAILSCALE | Diagnostic pair VPN",
+      "summary": "Test Tailscale vers une IP VPN autorisée",
+      "os": [
+        "linux"
+      ],
+      "icon": "network",
+      "danger": false,
+      "root": false
+    }
+  }
+}

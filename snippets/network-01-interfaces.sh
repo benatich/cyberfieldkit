@@ -1,0 +1,1 @@
+ip -br addr; ip -4 route; ip -6 route

@@ -1,0 +1,1 @@
+(if command -v iostat >/dev/null; then iostat -xz -y 1 5; else echo 'iostat absent (sysstat)'; fi)

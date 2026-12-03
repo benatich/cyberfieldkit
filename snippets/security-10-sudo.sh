@@ -1,0 +1,1 @@
+(getent group sudo wheel docker; awk -F: '$3==0 {print $1 ": UID 0"}' /etc/passwd)

@@ -1,0 +1,1 @@
+(if [ -r "$HOME/.ssh/authorized_keys" ]; then ssh-keygen -lf "$HOME/.ssh/authorized_keys"; else echo 'authorized_keys absent ou inaccessible'; fi)

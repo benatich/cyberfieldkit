@@ -1,0 +1,1 @@
+(read -r -p "Service (ssh/sshd/docker/tailscaled/caddy/headscale/fail2ban): " svc; case "$svc" in ssh|sshd|docker|tailscaled|caddy|headscale|fail2ban) sudo journalctl -u "$svc" -n 50 --no-pager | sed -E "s/hskey-[A-Za-z0-9_-]+/[REDACTED]/g" ;; *) echo "Service non autorisé" ;; esac)

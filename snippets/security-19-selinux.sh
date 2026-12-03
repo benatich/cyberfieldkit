@@ -1,0 +1,1 @@
+(if command -v getenforce >/dev/null; then getenforce; command -v sestatus >/dev/null && sestatus; else echo 'SELinux non détecté'; fi)

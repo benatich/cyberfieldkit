@@ -1,0 +1,1 @@
+(sudo journalctl -k -p warning --since '24 hours ago' -n 50 --no-pager)

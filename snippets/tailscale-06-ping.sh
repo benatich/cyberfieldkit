@@ -1,0 +1,1 @@
+(read -r -p 'IP VPN du pair autorisé : ' target; if [[ "$target" =~ ^[0-9A-Fa-f:.]+$ ]]; then timeout 15s tailscale ping -c 3 "$target"; else echo 'IP attendue'; fi)

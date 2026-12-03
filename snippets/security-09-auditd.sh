@@ -1,0 +1,1 @@
+systemctl is-active auditd; if command -v auditctl >/dev/null; then sudo auditctl -s; else echo "auditctl absent"; fi

@@ -1,0 +1,1 @@
+(sudo ls -ld /etc/crontab /etc/cron.d /var/spool/cron /var/spool/cron/crontabs 2>/dev/null; sudo find /etc/cron.d /var/spool/cron -xdev -maxdepth 2 -type f -printf '%TY-%Tm-%Td %TH:%TM %u %p\n' 2>/dev/null | head -80)

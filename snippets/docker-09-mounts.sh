@@ -1,0 +1,1 @@
+(for c in $(docker ps -q); do docker inspect --format '{{.Name}} {{range .Mounts}}{{.Source}} -> {{.Destination}} RW={{.RW}}; {{end}}' "$c"; done)

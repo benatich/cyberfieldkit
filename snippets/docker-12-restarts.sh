@@ -1,0 +1,1 @@
+(for c in $(docker ps -aq); do docker inspect --format '{{.Name}} Status={{.State.Status}} RestartCount={{.RestartCount}} OOM={{.State.OOMKilled}} Exit={{.State.ExitCode}}' "$c"; done)

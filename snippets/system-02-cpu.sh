@@ -1,0 +1,1 @@
+ps -eo pid,user,comm,%cpu,%mem --sort=-%cpu | head -15

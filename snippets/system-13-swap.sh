@@ -1,0 +1,1 @@
+(swapon --show; grep -E '^(MemAvailable|SwapTotal|SwapFree|Dirty|Writeback|Slab|SReclaimable):' /proc/meminfo)

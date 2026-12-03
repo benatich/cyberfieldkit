@@ -1,0 +1,1 @@
+(ip -br link; ip -o link show | head -40)

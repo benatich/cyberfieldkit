@@ -1,0 +1,1 @@
+(for c in $(docker ps -q); do docker inspect --format '{{.Name}} CapAdd={{.HostConfig.CapAdd}} CapDrop={{.HostConfig.CapDrop}} SecurityOpt={{.HostConfig.SecurityOpt}}' "$c"; done)

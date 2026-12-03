@@ -1,0 +1,1 @@
+docker ps -q | while IFS= read -r c; do [ -n "$c" ] && docker inspect --format "{{.Name}} User={{.Config.User}} Privileged={{.HostConfig.Privileged}} Network={{.HostConfig.NetworkMode}} ReadOnly={{.HostConfig.ReadonlyRootfs}}" "$c"; done

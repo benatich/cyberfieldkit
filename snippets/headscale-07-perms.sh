@@ -1,0 +1,1 @@
+(sudo stat -c '%a %U:%G %n' /etc/headscale/config.yaml /etc/headscale/policy.json /var/lib/headscale /var/lib/headscale/noise_private.key /var/lib/headscale/db.sqlite)

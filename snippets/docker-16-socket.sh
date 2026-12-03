@@ -1,0 +1,1 @@
+(stat -c '%a %U:%G %n' /var/run/docker.sock; getent group docker)

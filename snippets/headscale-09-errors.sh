@@ -1,0 +1,1 @@
+(sudo journalctl -u headscale -p warning --since '24 hours ago' -n 50 --no-pager | sed -E 's/hskey-[A-Za-z0-9_-]+/[REDACTED]/g')

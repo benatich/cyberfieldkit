@@ -1,0 +1,1 @@
+(ip -4 neigh show; ip -6 neigh show)

@@ -1,0 +1,1 @@
+timeout 8s df -lhT -x tmpfs -x devtmpfs; lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS

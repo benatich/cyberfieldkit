@@ -1,0 +1,1 @@
+(ps -eo state,pid,ppid,user,wchan:25,comm | awk 'NR==1 || $1 ~ /^D/' | head -60)

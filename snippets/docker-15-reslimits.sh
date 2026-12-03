@@ -1,0 +1,1 @@
+(for c in $(docker ps -q); do docker inspect --format '{{.Name}} MemoryBytes={{.HostConfig.Memory}} NanoCPUs={{.HostConfig.NanoCpus}} PidsLimit={{.HostConfig.PidsLimit}}' "$c"; done)

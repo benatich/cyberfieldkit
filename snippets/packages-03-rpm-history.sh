@@ -1,0 +1,1 @@
+(if command -v rpm >/dev/null; then timeout 15s rpm -qa --last | head -30; else echo "RPM absent"; fi)

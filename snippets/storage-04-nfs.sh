@@ -1,0 +1,1 @@
+(if command -v nfsstat >/dev/null; then timeout 5s nfsstat -c; fi; findmnt -rn -t nfs,nfs4 -o TARGET,SOURCE,FSTYPE)

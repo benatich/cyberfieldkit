@@ -1,0 +1,1 @@
+(if command -v auditctl >/dev/null; then sudo timeout 10s auditctl -l; else echo 'auditctl absent'; fi)

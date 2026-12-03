@@ -1,0 +1,1 @@
+(read -r -p 'Nom du paquet : ' pkg; if [[ "$pkg" =~ ^[A-Za-z0-9][A-Za-z0-9.+_-]*$ ]]; then if command -v dpkg-query >/dev/null; then dpkg-query -W "$pkg"; elif command -v rpm >/dev/null; then rpm -q "$pkg"; fi; else echo 'Nom invalide'; fi)

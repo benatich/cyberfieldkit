@@ -1,0 +1,1 @@
+(sudo journalctl -u ssh -u sshd --since '24 hours ago' --no-pager -g 'Accepted ' -n 50)

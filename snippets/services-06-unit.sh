@@ -1,0 +1,1 @@
+(read -r -p 'Nom du service : ' svc; if [[ "$svc" =~ ^[A-Za-z0-9][A-Za-z0-9_.@-]*$ ]]; then systemctl show "$svc" --no-pager -p ActiveState -p SubState -p MainPID -p MemoryCurrent -p NRestarts -p Result; else echo 'Nom invalide'; fi)

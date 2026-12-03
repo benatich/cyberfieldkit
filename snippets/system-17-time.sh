@@ -1,0 +1,1 @@
+(timedatectl status; if command -v chronyc >/dev/null; then timeout 5s chronyc tracking; fi)

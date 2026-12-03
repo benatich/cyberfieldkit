@@ -1,0 +1,1 @@
+(if command -v lsof >/dev/null; then sudo timeout 10s lsof -nP -b +L1 | head -60; else echo 'lsof absent'; fi)

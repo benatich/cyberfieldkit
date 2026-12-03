@@ -1,0 +1,1 @@
+(for f in /proc/pressure/{cpu,memory,io}; do [ ! -r "$f" ] || { echo "=== $f ==="; cat "$f"; }; done)

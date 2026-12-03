@@ -1,0 +1,1 @@
+(sudo timeout 15s caddy adapt --config /etc/caddy/Caddyfile --adapter caddyfile >/dev/null && echo 'Caddyfile adaptation OK (not full validation)')

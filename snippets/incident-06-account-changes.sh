@@ -1,0 +1,1 @@
+(sudo stat -c '%y %a %U:%G %n' /etc/passwd /etc/group /etc/shadow /etc/sudoers; sudo find /etc/sudoers.d -maxdepth 1 -type f -printf '%TY-%Tm-%Td %TH:%TM %p\n' | head -30)

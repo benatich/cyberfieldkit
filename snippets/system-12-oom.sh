@@ -1,0 +1,1 @@
+(sudo journalctl -k --since '7 days ago' --no-pager -g 'Out of memory|oom-kill|Killed process' -n 50)

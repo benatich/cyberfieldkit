@@ -1,0 +1,1 @@
+(systemctl is-enabled apt-daily.timer apt-daily-upgrade.timer; systemctl list-timers --all --no-pager 'apt-*'; systemctl is-active unattended-upgrades)

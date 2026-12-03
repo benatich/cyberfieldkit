@@ -1,0 +1,1 @@
+(read -r -p 'Nom DNS HTTPS autorisé : ' host; if [[ "$host" =~ ^[A-Za-z0-9][A-Za-z0-9.-]{0,252}$ ]]; then timeout 12s openssl s_client -connect "$host:443" -servername "$host" </dev/null 2>/dev/null | openssl x509 -noout -subject -issuer -dates; else echo 'Nom invalide'; fi)

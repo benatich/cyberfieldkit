@@ -1,0 +1,3 @@
+# Validation scope
+
+Community release v1.1.1: 112/112 Bash syntax checks, 112/112 manifest mappings, size limit and metadata checks, and SHA-256 checks for all snippets, manifest and license. These are static checks, not proof of correct execution or security. Original v1.1.0 had selected local tests, not full target-host testing. The five adjusted command files in v1.1.1 were syntax-checked, not run against live services. A targeted scan for known project-specific endpoints and key-like strings was performed; not an exhaustive secret audit. The public Gist and real WebSSH import still require validation after publication.

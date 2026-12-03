@@ -1,0 +1,1 @@
+timeout 30s docker system df
